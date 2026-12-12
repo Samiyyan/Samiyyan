@@ -71,21 +71,6 @@ me.say_hello()
 
 </div>
 
-## 🏆 GitHub Trophies
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=Samiyyan&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&column=4" width="100%" />
-
-</div>
-
-## 📈 Contribution Graph
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Samiyyan&theme=tokyo-night&hide_border=true&area=true" width="100%" />
-
-</div>
 
 ## 🐍 Contribution Snake
 
