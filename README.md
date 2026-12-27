@@ -15,7 +15,7 @@
 
 ### Short description really matters!?
 - I am Samiyyan Alam, a young developer who loves coding too much. I build projects mainly open-source, contribute to open source projects. I am full stack web developer too. 
-###### [THIS IS SECRET. DO NOT READ!] I am 13 yrs old💀
+
 
 ### 🛠️ Tech Stack
 - Really cool sneaky snake, Python
